@@ -1,6 +1,6 @@
 # Post-hack fund flows, October to December 2026
 
-By Philipp Grushko, Apeiron Research. Free to quote with attribution (CC BY 4.0).
+By Phil Grushyn, Apeiron Research. Free to quote with attribution (CC BY 4.0).
 
 Page: https://philgr8.github.io/post-hack-fund-flows/
 
